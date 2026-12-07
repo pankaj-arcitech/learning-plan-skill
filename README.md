@@ -21,7 +21,7 @@ A Claude skill that builds a time-boxed learning plan when you have little time 
 | Flag | Default | Meaning |
 |---|---|---|
 | `--mins N` | 30 | Minutes per day you can really spare |
-| `--days N` | 30 | Number of days in the horizon |
+| `--days N` | 3 | Number of days in the horizon |
 | `--no-teach` | off | Plan only, no lessons |
 
 ## Install

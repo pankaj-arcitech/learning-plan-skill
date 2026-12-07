@@ -7,14 +7,14 @@ description: Build a time-boxed learning plan when you have little time and many
 
 Usage: `/learning-plan <topics> [--mins N] [--days N] [--no-teach]`
 
-Defaults: `--mins 30`, `--days 30`. Never assume more time than the user states.
+Defaults: `--mins 30`, `--days 3`. Never assume more time than the user states.
 
 ## 1. Gather inputs
 
 Ask only for what is missing, in ONE short message:
 - **Topics**: everything the user wants to learn.
 - **Minutes per day** they can really spare (default 30).
-- **Horizon in days** (default 30).
+- **Horizon in days** (default 3).
 - **Current level** per topic: none / some / comfortable.
 - **Why** (work need, project, curiosity). This sets priority.
 
