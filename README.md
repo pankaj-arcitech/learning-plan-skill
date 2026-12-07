@@ -26,11 +26,20 @@ A Claude skill that builds a time-boxed learning plan when you have little time 
 
 ## Install
 
-Copy the folder into your Claude skills directory, for example:
+Add the marketplace, then install the plugin:
 
-```bash
-mkdir -p ~/.claude/skills
-cp -r learning-plan-skill ~/.claude/skills/learning-plan
+```powershell
+claude plugin marketplace add pankaj-arcitech/learning-plan-skill
+```
+
+```powershell
+claude plugin install learning-plan@learning-plan-skills
+```
+
+For a local copy before pushing, add the folder as the marketplace instead:
+
+```powershell
+claude plugin marketplace add ~/A-Drive/projects/Personal/learning-plan-skill
 ```
 
 Restart Claude Code, then run `/learning-plan`.
@@ -42,7 +51,9 @@ Restart Claude Code, then run `/learning-plan`.
 
 ## Files
 
-- `SKILL.md`: the skill instructions Claude follows.
+- `.claude-plugin/marketplace.json`: marketplace listing for the plugin.
+- `plugins/learning-plan/.claude-plugin/plugin.json`: plugin manifest.
+- `plugins/learning-plan/skills/learning-plan/SKILL.md`: the skill instructions Claude follows.
 - `README.md`: this file.
 
 ## Notes

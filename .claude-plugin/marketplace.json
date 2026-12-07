@@ -1,0 +1,16 @@
+{
+  "name": "learning-plan-skills",
+  "owner": {
+    "name": "PankajSajekar"
+  },
+  "metadata": {
+    "description": "Claude Code skills for building time-boxed learning plans."
+  },
+  "plugins": [
+    {
+      "name": "learning-plan",
+      "source": "./plugins/learning-plan",
+      "description": "Builds a time-boxed learning plan: triages topics, makes a day-by-day checklist, saves it as markdown, and optionally teaches each lesson in chat."
+    }
+  ]
+}

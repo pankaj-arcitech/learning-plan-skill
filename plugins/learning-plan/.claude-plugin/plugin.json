@@ -1,0 +1,8 @@
+{
+  "name": "learning-plan",
+  "version": "0.1.0",
+  "description": "Builds a time-boxed learning plan when you have little time and many topics: triages topics, makes a day-by-day checklist, saves it as markdown, and optionally teaches each lesson in chat.",
+  "author": {
+    "name": "PankajSajekar"
+  }
+}
